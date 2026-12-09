@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-08T18:52:35Z",
+ "maj": "2026-12-09T04:01:50Z",
  "competitions": [
   {
    "comp": "UCL",
    "journees": 8,
-   "matchsJoues": 90,
+   "matchsJoues": 99,
    "toursFinale": 0,
    "classement": 36,
-   "octets": 68354
+   "octets": 68568
   },
   {
    "comp": "UEL",
